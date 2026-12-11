@@ -404,7 +404,7 @@ function main(config) {
 
     "美国": "United_States.png",
 
-    "加拿大": "Other.png",
+    "加拿大": "canada.png",
 
     "英国": "Other.png",
 
